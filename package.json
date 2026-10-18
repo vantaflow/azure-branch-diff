@@ -3,7 +3,7 @@
   "productName": "Azure Branch Diff",
   "version": "1.5.4",
   "description": "Comparer des branches Azure DevOps, créer des PR et résoudre les conflits",
-  "author": "Vanta Flow",
+  "author": "vantaflow",
   "private": true,
   "main": "out/main/index.js",
   "scripts": {
